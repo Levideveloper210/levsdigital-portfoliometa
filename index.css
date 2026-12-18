@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { scroll-behavior: smooth; }
+body { background:#1D1026; color:#fff; font-family:Inter,system-ui,sans-serif; }
+::selection { background:#E8501E; color:#fff; }
+.bg-blueprint { background-image:linear-gradient(rgba(232,80,30,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(232,80,30,.10) 1px,transparent 1px); background-size:56px 56px; }
+.text-outline { color:transparent; -webkit-text-stroke:1px rgba(232,80,30,.35); }
+.clip-corner { border-radius:999px; }
+@keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+.animate-marquee { animation:marquee 24s linear infinite; }
+input,select,textarea { outline:none; }
+input:focus,select:focus,textarea:focus { border-color:#E8501E !important; box-shadow:0 0 0 3px rgba(232,80,30,.20); }
+
+html, body { overflow-x:hidden; }
+section[id] { scroll-margin-top:112px; }
+img { max-width:100%; }
+button, a { -webkit-tap-highlight-color:transparent; }
+@media (max-width:640px) { input, select, textarea { font-size:16px; } }
